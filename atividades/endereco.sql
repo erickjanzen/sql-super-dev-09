@@ -1,21 +1,24 @@
-/*
+    CREATE TABLE estado(
+        id INT PRIMARY KEY AUTO_INCREMENT,
+        nome VARCHAR(40) NOT NULL,
+        sigla CHAR(2) NOT NULL
+    );
 
-Criar tabela de estados (com 2 estados)
-- id
-- nome
-- sigla
-Criar tabela de cidades (com 2 cidades por estado)
-- id
-- nome
-- quantidade habitantes
-Criar tabela de bairros (com 2 bairros por cidade)
-- id
-- nome
-Criar endereço por bairro (com 1 endereços por bairro)
-- id 
-- cep
-- logradouro
-- numero
-- complemento
+INSERT INTO estado (nome, sigla) VALUES
+("Paraná", "PR"),
+("São Paulo", "SP");
 
-*/
+CREATE TABLE cidades(
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(40) NOT NULL,
+    quantidade_habitantes INT NOT NULL,
+    id_estado INT NOT NULL,
+
+    FOREIGN KEY (id_estado) REFERENCES estado(id)
+);
+
+INSERT INTO cidades (id_estado, nome, quantidade_habitantes) VALUES
+(1, "Witmarsum", 4255),
+(1, "Curitiba", 1830795),
+(2, "Itapevi", 232513),
+(2, "São Carlos", 266000)
