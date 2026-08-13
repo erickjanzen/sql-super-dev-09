@@ -1,0 +1,24 @@
+
+Criar tabela pets com os campos (nome, data_nascimento DATE, id_cliente, id_raca, lembrar de definir FK)
+
+Inserir no mínimo de 1 pet por raça
+
+Alterar tabela adicionando colunas de sexo (armazenar como f ou m), peso
+
+Atualizar todos os pets com exeção do cachorro definindo o sexo e peso
+
+
+
+Consultar todos os pets
+
+Consultar todos os pets apresentando os dados da raca
+
+Consultar todos os pets apresentando os dados da especie
+
+Consultar todos os pets apresentando os dados do cliente
+
+Consultar todos os pets apresentando os dados da raca, especie, cliente
+
+Consultar todos os pets que não tem peso definido
+
+*/
